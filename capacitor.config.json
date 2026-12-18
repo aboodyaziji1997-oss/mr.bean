@@ -1,0 +1,15 @@
+{
+  "appId": "sy.mrbean.latakia",
+  "appName": "Mr.Bean",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "backgroundColor": "#F6FBF3",
+      "showSpinner": false
+    }
+  }
+}

@@ -1,0 +1,551 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mr.Bean — الفروع وإشعارات القرب</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="c98b64ac6e0dc216===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'olive-brand': '#2F4538',
+        'sienna-accent': '#B85D3B',
+        'light-primary': '#192F23',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2F4538',
+        'light-on-primary-container': '#99B2A1',
+        'light-secondary': '#994626',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FF956E',
+        'light-on-secondary-container': '#762C0D',
+        'light-tertiary': '#3D2325',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#56383A',
+        'light-on-tertiary-container': '#CBA2A4',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F6FBF3',
+        'light-on-background': '#181D18',
+        'light-surface': '#F6FBF3',
+        'light-surface-dim': '#D7DBD4',
+        'light-surface-bright': '#F6FBF3',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5ED',
+        'light-surface-container': '#EBEFE7',
+        'light-surface-container-high': '#E5E9E2',
+        'light-surface-container-highest': '#DFE4DC',
+        'light-on-surface': '#181D18',
+        'light-surface-variant': '#DEE4DD',
+        'light-on-surface-variant': '#424844',
+        'light-outline': '#737973',
+        'light-outline-variant': '#C2C8C2',
+        'light-inverse-surface': '#2D322D',
+        'light-inverse-on-surface': '#EEF2EA',
+        'light-inverse-primary': '#B3CDBB',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#B3CDBB',
+        'dark-on-primary': '#1F3529',
+        'dark-primary-container': '#2F4538',
+        'dark-on-primary-container': '#99B2A1',
+        'dark-secondary': '#FFB59B',
+        'dark-on-secondary': '#5C1A00',
+        'dark-secondary-container': '#7E3113',
+        'dark-on-secondary-container': '#FFA07F',
+        'dark-tertiary': '#E7BCBE',
+        'dark-on-tertiary': '#45292B',
+        'dark-tertiary-container': '#56383A',
+        'dark-on-tertiary-container': '#CBA2A4',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101510',
+        'dark-on-background': '#DFE4DC',
+        'dark-surface': '#101510',
+        'dark-surface-dim': '#101510',
+        'dark-surface-bright': '#353A35',
+        'dark-surface-container-lowest': '#0B0F0B',
+        'dark-surface-container-low': '#181D18',
+        'dark-surface-container': '#1C211C',
+        'dark-surface-container-high': '#262B26',
+        'dark-surface-container-highest': '#313631',
+        'dark-on-surface': '#DFE4DC',
+        'dark-surface-variant': '#424844',
+        'dark-on-surface-variant': '#C2C8C2',
+        'dark-outline': '#8C928D',
+        'dark-outline-variant': '#424844',
+        'dark-inverse-surface': '#DFE4DC',
+        'dark-inverse-on-surface': '#2D322D',
+        'dark-inverse-primary': '#4D6455',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Noto Kufi Arabic"', 'sans-serif'],
+        'headline': ['"Noto Kufi Arabic"', 'sans-serif'],
+        'title': ['"Noto Kufi Arabic"', 'sans-serif'],
+        'body': ['"Cairo"', 'sans-serif'],
+        'label': ['"Cairo"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '46px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto bg-light-surface flex flex-col pb-24">
+
+    <!-- Top Brand Header (Exact Shell Parity with HomeMenu) -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <div class="w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant p-1 flex items-center justify-center shrink-0 overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrASm3mFuE67kyeTB0KjGwfyQ2H3rcu1KjBC6r2tqAQnz-Y1DhaXvd-jjt6OcgllS4YTulgMjFHhMEPt72bq9eNi3O-G88_VRWQmapX3I52aOs6DYuhQczFTg1-8eGNXeU9-C1v3Zu5Gwa9vzNdDr_XuXEg5V5f12JKr8dw6KoFnocinmCt1dQzxtlHwREOTmF-1aD_dCLfr2ZEtDIctI2rZvsIr_XXeURhIUukYhs0FBNrEiyHtGE5HgaVo" alt="شعار Mr.Bean" class="w-full h-full object-contain mix-blend-multiply" data-stitch-original-src="9066668e2eb72fde===../../uploads/mr-bean-logo-black-f6341d.jpg">
+        </div>
+        <div class="flex flex-col min-w-0">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface leading-tight">Mr.Bean</span>
+          <button id="header-branch-toggle" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-gutter-xs text-light-on-surface-variant font-label text-label-sm hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-light-secondary" aria-hidden="true">location_on</span>
+            <span id="header-branch-name" data-design-text-token="label-sm">فرع شارع 8 آذار</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-lg flex flex-col gap-section">
+
+      <!-- Page Heading -->
+      <section class="flex flex-col gap-gutter-xs">
+        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">فروعنا في اللاذقية</h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">تصفح مواقع فروع Mr.Bean وفعّل إشعارات القرب التلقائية.</p>
+      </section>
+
+      <!-- Interactive Latakia Map Card -->
+      <section aria-label="خريطة فروع Mr.Bean في اللاذقية">
+        <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+          <!-- Stylized Vector Map of Latakia -->
+          <div class="relative w-full h-64 bg-light-surface-container-low overflow-hidden">
+            <svg viewBox="0 0 360 240" class="w-full h-full" role="img" aria-label="خريطة مواقع فرعي شارع 8 آذار والكورنيش الجنوبي في اللاذقية">
+              <!-- Sea Strip (West/Left in RTL or Bottom-Left coastline) -->
+              <path d="M0,155 Q95,148 165,185 T360,210 L360,240 L0,240 Z" fill="#DDE6E0"></path>
+              <path d="M0,155 Q95,148 165,185 T360,210" fill="none" stroke="#99B2A1" stroke-width="2"></path>
+
+              <!-- Major Latakia Street Grid -->
+              <g stroke="#D5DCD5" stroke-width="1.5" fill="none">
+                <path d="M0,55 L360,55"></path>
+                <path d="M0,105 L360,105"></path>
+                <path d="M75,0 L75,165"></path>
+                <path d="M180,0 L180,190"></path>
+                <path d="M275,0 L275,205"></path>
+                <path d="M40,145 Q140,135 260,180" stroke="#C2C8C2" stroke-width="3"></path>
+                <path d="M115,25 L265,90" stroke="#C2C8C2" stroke-width="3"></path>
+              </g>
+
+              <!-- Map District Labels -->
+              <text x="58" y="215" fill="#424844" font-family="Cairo, sans-serif" font-size="11" font-weight="600">البحر المتوسط</text>
+              <text x="200" y="47" fill="#424844" font-family="Cairo, sans-serif" font-size="10" font-weight="600">شارع 8 آذار</text>
+              <text x="152" y="132" fill="#424844" font-family="Cairo, sans-serif" font-size="10" font-weight="600">الكورنيش الجنوبي</text>
+
+              <!-- Proximity Radius Ring (Moves to Active Branch) -->
+              <circle id="map-proximity-ring" cx="235" cy="75" r="38" fill="#2F4538" fill-opacity="0.12" stroke="#2F4538" stroke-width="1.5" stroke-dasharray="4 4"></circle>
+
+              <!-- User Current Location Dot -->
+              <g transform="translate(175, 98)">
+                <circle cx="0" cy="0" r="10" fill="#B85D3B" fill-opacity="0.2"></circle>
+                <circle cx="0" cy="0" r="5" fill="#B85D3B" stroke="#FFFFFF" stroke-width="2"></circle>
+              </g>
+
+              <!-- Branch 1 Pin: 8 Azar -->
+              <g id="pin-azar" class="cursor-pointer" role="button" tabindex="0" aria-label="فرع شارع 8 آذار" transform="translate(235, 75)">
+                <circle id="pin-azar-bg" cx="0" cy="0" r="14" fill="#192F23" stroke="#FFFFFF" stroke-width="2.5"></circle>
+                <circle cx="0" cy="0" r="4" fill="#FFFFFF"></circle>
+              </g>
+
+              <!-- Branch 2 Pin: South Corniche -->
+              <g id="pin-corniche" class="cursor-pointer" role="button" tabindex="0" aria-label="فرع الكورنيش الجنوبي" transform="translate(115, 148)">
+                <circle id="pin-corniche-bg" cx="0" cy="0" r="12" fill="#737973" stroke="#FFFFFF" stroke-width="2"></circle>
+                <circle cx="0" cy="0" r="4" fill="#FFFFFF"></circle>
+              </g>
+            </svg>
+
+            <!-- Floating Map Legend -->
+            <div class="absolute top-3 right-3 rounded-full bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-gutter-xs flex items-center gap-gutter-sm">
+              <span class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-on-surface">
+                <span class="w-2.5 h-2.5 rounded-full bg-light-secondary inline-block"></span>
+                <span data-design-text-token="label-sm">موقعك</span>
+              </span>
+              <span class="text-light-outline-variant">|</span>
+              <span class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-on-surface">
+                <span class="w-2.5 h-2.5 rounded-full bg-light-primary inline-block"></span>
+                <span data-design-text-token="label-sm">الفرع</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- Selected Map Pin Summary Footer -->
+          <div class="p-gutter-lg flex items-center justify-between gap-gutter-md border-t border-light-outline-variant">
+            <div class="flex flex-col gap-gutter-xs min-w-0">
+              <span id="map-selected-title" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">فرع شارع 8 آذار</span>
+              <span id="map-selected-distance" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant tabular-nums">على بُعد 180 م من موقعك الحالي</span>
+            </div>
+            <a href="../home-menu/HomeMenu.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm font-label text-label-lg whitespace-nowrap shrink-0 transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">تصفح القائمة</span>
+            </a>
+          </div>
+        </article>
+      </section>
+
+      <!-- Proximity Notification Settings & Live Preview -->
+      <section aria-label="إعدادات إشعارات القرب">
+        <article data-component-id="card-filled" data-component-type="card" data-component-variant="filled" class="rounded-md bg-light-primary-container text-light-on-primary p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs min-w-0">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-light-on-primary" aria-hidden="true">notifications_active</span>
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary">تنبيه القرب التلقائي</h2>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container text-pretty">
+                يصلك إشعار ترحيبي باللغة العربية فور اقترابك من أي فرع لـ Mr.Bean.
+              </p>
+            </div>
+            <button id="proximity-toggle" type="button" role="switch" aria-checked="true" aria-label="تفعيل تنبيه القرب التلقائي" class="relative inline-flex h-7 w-12 shrink-0 items-center rounded-full bg-light-secondary p-1 transition-colors duration-state-change ease-state-change">
+              <span id="proximity-knob" class="inline-block h-5 w-5 rounded-full bg-light-on-secondary transition-transform duration-state-change ease-state-change -translate-x-5"></span>
+            </button>
+          </div>
+
+          <!-- Proximity Radius Selector -->
+          <div class="flex items-center justify-between gap-gutter-sm border-t border-light-primary pt-gutter-md">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary-container">نطاق التنبيه:</span>
+            <div class="flex items-center gap-gutter-xs" role="group" aria-label="نطاق التنبيه بالمتر">
+              <button type="button" data-radius="150" aria-pressed="false" class="radius-btn rounded-full bg-light-primary text-light-on-primary-container px-gutter-md py-gutter-xs font-label text-label-sm tabular-nums transition-colors duration-state-change ease-state-change">150 م</button>
+              <button type="button" data-radius="250" aria-pressed="true" class="radius-btn rounded-full bg-light-secondary text-light-on-secondary px-gutter-md py-gutter-xs font-label text-label-sm tabular-nums transition-colors duration-state-change ease-state-change">250 م</button>
+              <button type="button" data-radius="500" aria-pressed="false" class="radius-btn rounded-full bg-light-primary text-light-on-primary-container px-gutter-md py-gutter-xs font-label text-label-sm tabular-nums transition-colors duration-state-change ease-state-change">500 م</button>
+            </div>
+          </div>
+
+          <!-- Live Notification Preview -->
+          <div id="notification-preview" class="rounded-sm bg-light-primary p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary-container">معاينة الإشعار</span>
+              <span id="preview-status-badge" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary">مفعّل • 250 م</span>
+            </div>
+            <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary">هل تناولت قهوتك اليوم؟ اشتقنا لك</p>
+            <p id="preview-branch-body" data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">أنت بالقرب من فرع شارع 8 آذار — قهوتك المفضلة بانتظارك.</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- Branches List -->
+      <section aria-label="تفاصيل الفروع" class="flex flex-col gap-gutter-md">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">تفاصيل الفروع</h2>
+
+        <!-- Branch 1: 8 Azar -->
+        <article id="card-azar" data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="rounded-md bg-light-surface-container-lowest border border-light-primary p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">فرع شارع 8 آذار</h3>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">اللاذقية — شارع 8 آذار، مقابل المركز الثقافي</span>
+            </div>
+            <span class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-gutter-xs font-label text-label-sm text-light-primary shrink-0">
+              <span data-design-text-token="label-sm">مفتوح الآن</span>
+            </span>
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-sm text-light-on-surface-variant">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-light-secondary" aria-hidden="true">schedule</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md tabular-nums">8:00 ص – 12:00 م</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-light-secondary" aria-hidden="true">near_me</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md tabular-nums">على بُعد 180 م</span>
+            </div>
+          </div>
+
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            يقدّم قائمة القهوة المختصة والمشروبات الساخنة والباردة والسموزي والميلك شيك (95 صنفاً).
+          </p>
+
+          <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs">
+            <a href="../home-menu/HomeMenu.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary py-gutter-sm px-gutter-md font-label text-label-lg transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">قائمة الفرع</span>
+            </a>
+            <button type="button" data-focus-branch="azar" class="focus-branch-btn inline-flex items-center justify-center gap-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-primary py-gutter-sm px-gutter-md font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-base" aria-hidden="true">my_location</span>
+              <span data-design-text-token="label-lg">تحديد على الخريطة</span>
+            </button>
+          </div>
+
+          <a href="https://maps.app.goo.gl/aRG5BXcDhmg6meyy6" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-primary py-gutter-sm px-gutter-md font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-base" aria-hidden="true">map</span>
+            <span data-design-text-token="label-lg">فتح الموقع في خرائط Google</span>
+            <span class="material-symbols-outlined text-base" aria-hidden="true">open_in_new</span>
+          </a>
+        </article>
+
+        <!-- Branch 2: South Corniche -->
+        <article id="card-corniche" data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">فرع الكورنيش الجنوبي</h3>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">اللاذقية — الكورنيش الجنوبي، إطلالة بحرية</span>
+            </div>
+            <span class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-gutter-xs font-label text-label-sm text-light-primary shrink-0">
+              <span data-design-text-token="label-sm">مفتوح الآن</span>
+            </span>
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-sm text-light-on-surface-variant">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-light-secondary" aria-hidden="true">schedule</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md tabular-nums">9:00 ص – 1:00 ص</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-light-secondary" aria-hidden="true">near_me</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md tabular-nums">على بُعد 450 م</span>
+            </div>
+          </div>
+
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            يتميّز بقائمة الكوكتيلات الطازجة والموهيتو والكريب والبانكيك والبراوني بالإضافة للقهوة (120 صنفاً).
+          </p>
+
+          <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs">
+            <a href="../corniche-menu/CornicheMenu.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary py-gutter-sm px-gutter-md font-label text-label-lg transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">قائمة الفرع</span>
+            </a>
+            <button type="button" data-focus-branch="corniche" class="focus-branch-btn inline-flex items-center justify-center gap-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-primary py-gutter-sm px-gutter-md font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-base" aria-hidden="true">my_location</span>
+              <span data-design-text-token="label-lg">تحديد على الخريطة</span>
+            </button>
+          </div>
+
+          <a href="https://maps.app.goo.gl/L8HdJT62W3ZJDqbL9" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-primary py-gutter-sm px-gutter-md font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-base" aria-hidden="true">map</span>
+            <span data-design-text-token="label-lg">فتح الموقع في خرائط Google</span>
+            <span class="material-symbols-outlined text-base" aria-hidden="true">open_in_new</span>
+          </a>
+        </article>
+      </section>
+    </main>
+
+    <!-- Bottom Navigation Shell (Exact Shell Parity with HomeMenu) -->
+    <nav aria-label="التنقل الرئيسي" class="fixed bottom-0 inset-x-0 z-20 max-w-md mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant px-page-margin py-gutter-sm">
+      <div class="grid grid-cols-2 items-center">
+        <a href="../home-menu/HomeMenu.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined" aria-hidden="true">local_cafe</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">القائمة</span>
+        </a>
+        <a href="#branches" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-primary">
+          <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">location_on</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">الفروع</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <script>
+    (function () {
+      var branchData = {
+        azar: {
+          name: 'فرع شارع 8 آذار',
+          distanceText: 'على بُعد 180 م من موقعك الحالي',
+          previewBody: 'أنت بالقرب من فرع شارع 8 آذار — قهوتك المفضلة بانتظارك.',
+          cx: '235',
+          cy: '75'
+        },
+        corniche: {
+          name: 'فرع الكورنيش الجنوبي',
+          distanceText: 'على بُعد 450 م من موقعك الحالي',
+          previewBody: 'أنت بالقرب من فرع الكورنيش الجنوبي — استمتع بقهوتك وكوكتيلاتنا على البحر.',
+          cx: '115',
+          cy: '148'
+        }
+      };
+
+      var activeBranch = 'azar';
+      var proximityEnabled = true;
+      var activeRadius = '250';
+
+      var headerBranchToggle = document.getElementById('header-branch-toggle');
+      var headerBranchName = document.getElementById('header-branch-name');
+      var mapRing = document.getElementById('map-proximity-ring');
+      var pinAzarBg = document.getElementById('pin-azar-bg');
+      var pinCornicheBg = document.getElementById('pin-corniche-bg');
+      var mapSelectedTitle = document.getElementById('map-selected-title');
+      var mapSelectedDistance = document.getElementById('map-selected-distance');
+      var previewBranchBody = document.getElementById('preview-branch-body');
+      var previewStatusBadge = document.getElementById('preview-status-badge');
+      var notificationPreview = document.getElementById('notification-preview');
+      var proximityToggle = document.getElementById('proximity-toggle');
+      var proximityKnob = document.getElementById('proximity-knob');
+      var cardAzar = document.getElementById('card-azar');
+      var cardCorniche = document.getElementById('card-corniche');
+      var radiusBtns = document.querySelectorAll('.radius-btn');
+
+      function updateMapAndCards() {
+        var b = branchData[activeBranch];
+        headerBranchName.textContent = b.name;
+        mapSelectedTitle.textContent = b.name;
+        mapSelectedDistance.textContent = b.distanceText;
+        previewBranchBody.textContent = b.previewBody;
+
+        mapRing.setAttribute('cx', b.cx);
+        mapRing.setAttribute('cy', b.cy);
+        var rSize = activeRadius === '150' ? '26' : (activeRadius === '250' ? '38' : '54');
+        mapRing.setAttribute('r', proximityEnabled ? rSize : '0');
+
+        if (activeBranch === 'azar') {
+          pinAzarBg.setAttribute('fill', '#192F23');
+          pinAzarBg.setAttribute('r', '14');
+          pinCornicheBg.setAttribute('fill', '#737973');
+          pinCornicheBg.setAttribute('r', '12');
+          cardAzar.classList.add('border-light-primary');
+          cardAzar.classList.remove('border-light-outline-variant');
+          cardCorniche.classList.add('border-light-outline-variant');
+          cardCorniche.classList.remove('border-light-primary');
+        } else {
+          pinCornicheBg.setAttribute('fill', '#192F23');
+          pinCornicheBg.setAttribute('r', '14');
+          pinAzarBg.setAttribute('fill', '#737973');
+          pinAzarBg.setAttribute('r', '12');
+          cardCorniche.classList.add('border-light-primary');
+          cardCorniche.classList.remove('border-light-outline-variant');
+          cardAzar.classList.add('border-light-outline-variant');
+          cardAzar.classList.remove('border-light-primary');
+        }
+      }
+
+      function updateProximityUI() {
+        proximityToggle.setAttribute('aria-checked', proximityEnabled ? 'true' : 'false');
+        if (proximityEnabled) {
+          proximityToggle.className = 'relative inline-flex h-7 w-12 shrink-0 items-center rounded-full bg-light-secondary p-1 transition-colors duration-state-change ease-state-change';
+          proximityKnob.className = 'inline-block h-5 w-5 rounded-full bg-light-on-secondary transition-transform duration-state-change ease-state-change -translate-x-5';
+          notificationPreview.className = 'rounded-sm bg-light-primary p-gutter-md flex flex-col gap-gutter-xs';
+          previewStatusBadge.textContent = 'مفعّل • ' + activeRadius + ' م';
+        } else {
+          proximityToggle.className = 'relative inline-flex h-7 w-12 shrink-0 items-center rounded-full bg-light-outline p-1 transition-colors duration-state-change ease-state-change';
+          proximityKnob.className = 'inline-block h-5 w-5 rounded-full bg-light-on-secondary transition-transform duration-state-change ease-state-change translate-x-0';
+          notificationPreview.className = 'rounded-sm bg-light-primary p-gutter-md flex flex-col gap-gutter-xs opacity-60';
+          previewStatusBadge.textContent = 'متوقف مؤقتاً';
+        }
+        updateMapAndCards();
+      }
+
+      document.getElementById('pin-azar').addEventListener('click', function () {
+        activeBranch = 'azar';
+        updateMapAndCards();
+      });
+
+      document.getElementById('pin-corniche').addEventListener('click', function () {
+        activeBranch = 'corniche';
+        updateMapAndCards();
+      });
+
+      document.querySelectorAll('.focus-branch-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeBranch = btn.getAttribute('data-focus-branch');
+          updateMapAndCards();
+        });
+      });
+
+      if (headerBranchToggle) {
+        headerBranchToggle.addEventListener('click', function () {
+          activeBranch = activeBranch === 'azar' ? 'corniche' : 'azar';
+          updateMapAndCards();
+        });
+      }
+
+      proximityToggle.addEventListener('click', function () {
+        proximityEnabled = !proximityEnabled;
+        updateProximityUI();
+      });
+
+      radiusBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeRadius = btn.getAttribute('data-radius');
+          radiusBtns.forEach(function (b) {
+            var selected = b.getAttribute('data-radius') === activeRadius;
+            b.setAttribute('aria-pressed', selected ? 'true' : 'false');
+            b.className = selected
+              ? 'radius-btn rounded-full bg-light-secondary text-light-on-secondary px-gutter-md py-gutter-xs font-label text-label-sm tabular-nums transition-colors duration-state-change ease-state-change'
+              : 'radius-btn rounded-full bg-light-primary text-light-on-primary-container px-gutter-md py-gutter-xs font-label text-label-sm tabular-nums transition-colors duration-state-change ease-state-change';
+          });
+          updateProximityUI();
+        });
+      });
+
+      updateProximityUI();
+    })();
+  </script>
+
+
+</body></html>

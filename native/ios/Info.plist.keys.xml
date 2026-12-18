@@ -1,0 +1,16 @@
+<!--
+  أضف هذه المفاتيح داخل <dict> الرئيسي في ملف ios/App/App/Info.plist
+-->
+<key>NSLocationWhenInUseUsageDescription</key>
+<string>يستخدم Mr.Bean موقعك لإظهار أقرب فرع إليك وحساب المسافة في اللاذقية.</string>
+
+<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+<string>يستخدم Mr.Bean موقعك في الخلفية لإرسال إشعار ترحيبي فور اقترابك من فرع شارع 8 آذار أو الكورنيش الجنوبي.</string>
+
+<key>NSLocationAlwaysUsageDescription</key>
+<string>يستخدم Mr.Bean موقعك لإرسال تنبيهات القرب التلقائية حتى عندما يكون التطبيق مغلقاً.</string>
+
+<key>UIBackgroundModes</key>
+<array>
+    <string>location</string>
+</array>

@@ -1,0 +1,6 @@
+{
+  "name": "Mr.Bean — الفروع وإشعارات القرب",
+  "description": "تصفح مواقع فروع Mr.Bean في اللاذقية وفعّل إشعارات القرب التلقائية وتصفح قوائم المشروبات والحلويات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
